@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<!--basic html-->
+<!--semantic html-->
+<!--accessibility-->
+<!--form-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jojo's Bizarre Adventure - Contact Us</title>
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <a href="../index.html" aria-label="Return to Home Page">
+        <img
+          src="../assets/images/JoJo's_Bizarre_Adventure_logo.png"
+          alt="Jojo's Bizarre Adventure Logo"
+          width="100"
+        />
+      </a>
+      <nav>
+        <a href="../index.html" id="return-to-home-page">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://www.viz.com/" target="_blank"
+          >Check out the official store!</a
+        >
+      </nav>
+    </header>
+    <main>
+      <p>Page Three</p>
+      <h1>Contact</h1>
+      <p>Get in touch with us!</p>
+      <h2>Jojo's Bizarre Adventure Feedback Form</h2>
+      <p>
+        Thank you for reading the manga. Please provide feedback on your recent
+        reading experience.
+      </p>
+      <!-- not connected to a backend -->
+      <form method="POST" action="example.com/submit-feedback">
+        <fieldset>
+          <legend>Personal Information</legend>
+          <label for="full-name">Name (required):</label>
+          <input
+            type="text"
+            id="full-name"
+            name="name"
+            placeholder="e.g., John Doe"
+            required
+            size="20"
+            autofocus
+            minlength="2"
+            maxlength="100"
+            aria-describedby="name-help"
+          />
+          <p id="name-help">
+            Your name must be between 2 and 100 characters long.
+          </p>
+          <label for="email">Email address (required):</label>
+          <input
+            placeholder="example@email.com"
+            required
+            id="email"
+            type="email"
+            name="email"
+            size="20"
+            aria-describedby="email-help"
+          />
+          <p id="email-help">Please enter a valid email address.</p>
+          <label for="age">Age (optional):</label>
+          <input type="number" name="age" id="age" min="3" max="100" />
+        </fieldset>
+
+        <fieldset>
+          <legend>Have you read all of the manga? (required)</legend>
+          <input
+            id="yes-option"
+            type="radio"
+            name="manga-read"
+            value="yes"
+            required
+          />
+          <label for="yes-option">Yes</label>
+          <input
+            id="no-option"
+            type="radio"
+            name="manga-read"
+            value="no"
+            required
+          />
+          <label for="no-option">No</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>
+            How did you discover the manga? (Check all that apply)
+          </legend>
+
+          <input type="checkbox" id="ads" name="choice" value="ads" />
+          <label for="ads">Social Media Ads</label>
+
+          <input
+            type="checkbox"
+            id="recommendation"
+            name="choice"
+            value="recommendation"
+          />
+          <label for="recommendation">Personal Recommendation</label>
+
+          <input type="checkbox" id="store" name="choice" value="store" />
+          <label for="store">Store</label>
+
+          <input
+            type="checkbox"
+            id="reputation"
+            name="choice"
+            value="reputation"
+          />
+          <label for="reputation">Reputation</label>
+
+          <input
+            type="checkbox"
+            id="online-retailer"
+            name="choice"
+            value="online-retailer"
+          />
+          <label for="online-retailer">Online Retailer</label>
+          <input
+            type="checkbox"
+            id="DISABLED-EXAMPLE"
+            name="choice"
+            value="DISABLED-EXAMPLE"
+            disabled
+          />
+          <label for="DISABLED-EXAMPLE">Disabled Example</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Ratings (required)</legend>
+          <input type="text" value="IMDB 9.810" readonly />
+          <label for="manga">How was the manga?</label>
+
+          <input
+            type="range"
+            id="rating"
+            name="rating"
+            value="5"
+            min="1"
+            max="10"
+          />
+          <label for="rating">Rating -/10</label>
+
+          <select name="manga" id="manga" required>
+            <option value="" selected>Please select</option>
+            <option value="poor">Poor</option>
+            <option value="satisfactory">Satisfactory</option>
+            <option value="good">Good</option>
+            <option value="very-good">Very Good</option>
+            <option value="excellent">Excellent</option>
+          </select>
+
+          <label for="art">How was the art?</label>
+
+          <select name="art" id="art" required>
+            <option value="" selected>Please select</option>
+            <option value="poor">Poor</option>
+            <option value="satisfactory">Satisfactory</option>
+            <option value="good">Good</option>
+            <option value="very-good">Very Good</option>
+            <option value="excellent">Excellent</option>
+          </select>
+        </fieldset>
+
+        <label for="comments">Other Comments?</label>
+        <textarea cols="30" rows="10" name="comments" id="comments"></textarea>
+        <!-- Submit Button -->
+        <button type="submit">Submit</button>
+
+        <!-- Reset Button -->
+        <button type="reset">Reset</button>
+      </form>
+      <h2>Contact Information</h2>
+      <address>
+        <p>Email: <a href="mailto:hello@example.com">hello@example.com</a></p>
+        <p>
+          Website:
+          <a href="https://www.jojowiki.com/" target="_self"
+            >Jojo's Bizarre Adventure wiki</a
+          >
+        </p>
+      </address>
+      <p>
+        <a href="../index.html">Return to Home</a> or
+        <a href="about.html">read about</a>
+      </p>
+    </main>
+    <footer>
+      <p>Jojo's Bizarre Adventure - Contact Us</p>
+    </footer>
+  </body>
+</html>
